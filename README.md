@@ -11,7 +11,7 @@ add(2, 3)       # 5
 subtract(5, 2)  # 3
 ```
 
-This project is intentationally simple so it's easy to read end-to-end.
+This project is intentionally simple so it's easy to read end-to-end.
 
 ## Running tests
 
